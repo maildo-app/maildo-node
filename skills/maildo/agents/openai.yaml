@@ -1,0 +1,4 @@
+interface:
+  display_name: "Maildo"
+  short_description: "Connect app email and support inboxes with Maildo"
+  default_prompt: "Use $maildo to integrate transactional email and support replies into this application."

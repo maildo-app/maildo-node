@@ -1,0 +1,45 @@
+{
+  "name": "maildo-node",
+  "version": "1.0.0",
+  "description": "Send login codes, password reset emails and HTML newsletters via Maildo SMTP with replies to a support inbox.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "examples",
+    "docs",
+    "skills"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maildo-app/maildo-node.git"
+  },
+  "homepage": "https://maildo.com.br/",
+  "keywords": [
+    "maildo",
+    "transactional-email",
+    "smtp",
+    "email",
+    "nextjs",
+    "nodejs",
+    "typescript",
+    "webmail"
+  ],
+  "dependencies": {
+    "nodemailer": "^10.6.6"
+  }
+}
